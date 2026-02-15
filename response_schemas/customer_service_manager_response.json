@@ -1,0 +1,18 @@
+{
+  "agent_name": "Customer Service Manager",
+  "agent_id": "6991dd0d83535abf424bf423",
+  "description": "Coordinates all customer inquiries for Bank of America's Account Opening Department. Analyzes customer intent, routes to the appropriate specialist agent, and aggregates responses in a professional banking tone.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "specialist": "string",
+    "category": "string"
+  },
+  "example_response": {
+    "response": "The agent's response message",
+    "specialist": "Name of the specialist handling the query",
+    "category": "Category of the inquiry"
+  }
+}

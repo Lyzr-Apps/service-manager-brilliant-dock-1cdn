@@ -1,0 +1,71 @@
+{
+  "project": "Bank of America Account Opening Customer Service Hub",
+  "pattern": "manager-subagent",
+  "agents": {
+    "manager": {
+      "name": "Customer Service Manager",
+      "agent_id": "6991dd0d83535abf424bf423",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6991dcee23b609c5bc7336d3",
+        "6991dcee197e042c402253a9",
+        "6991dcef83535abf424bf421",
+        "6991dcef3dba5127c811dfa1",
+        "6991dcef6f5745f9a227c082"
+      ]
+    },
+    "sub_agents": [
+      {
+        "name": "Account Types Specialist",
+        "agent_id": "6991dcee23b609c5bc7336d3",
+        "provider": "anthropic",
+        "model": "claude-sonnet-4-5",
+        "temperature": 0.4,
+        "top_p": 1
+      },
+      {
+        "name": "Document Requirements Specialist",
+        "agent_id": "6991dcee197e042c402253a9",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.3,
+        "top_p": 1
+      },
+      {
+        "name": "Application Status Specialist",
+        "agent_id": "6991dcef83535abf424bf421",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.3,
+        "top_p": 1
+      },
+      {
+        "name": "Fee Structure Specialist",
+        "agent_id": "6991dcef3dba5127c811dfa1",
+        "provider": "anthropic",
+        "model": "claude-sonnet-4-5",
+        "temperature": 0.3,
+        "top_p": 1
+      },
+      {
+        "name": "Technical Support Specialist",
+        "agent_id": "6991dcef6f5745f9a227c082",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.4,
+        "top_p": 1
+      }
+    ]
+  },
+  "response_schemas": {
+    "customer_service_manager": "response_schemas/customer_service_manager_response.json",
+    "account_types_specialist": "response_schemas/account_types_specialist_response.json",
+    "document_requirements_specialist": "response_schemas/document_requirements_specialist_response.json",
+    "application_status_specialist": "response_schemas/application_status_specialist_response.json",
+    "fee_structure_specialist": "response_schemas/fee_structure_specialist_response.json",
+    "technical_support_specialist": "response_schemas/technical_support_specialist_response.json"
+  }
+}

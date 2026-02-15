@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Customer Inquiry", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Customer Service Manager", "nodeCategory": "agent"},
+    {"id": "account_types_agent", "type": "Agent", "label": "Account Types Specialist", "nodeCategory": "agent"},
+    {"id": "document_req_agent", "type": "Agent", "label": "Document Requirements Specialist", "nodeCategory": "agent"},
+    {"id": "app_status_agent", "type": "Agent", "label": "Application Status Specialist", "nodeCategory": "agent"},
+    {"id": "fee_structure_agent", "type": "Agent", "label": "Fee Structure Specialist", "nodeCategory": "agent"},
+    {"id": "tech_support_agent", "type": "Agent", "label": "Technical Support Specialist", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Customer Response", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "account_types_agent"},
+    {"source": "manager_agent", "target": "document_req_agent"},
+    {"source": "manager_agent", "target": "app_status_agent"},
+    {"source": "manager_agent", "target": "fee_structure_agent"},
+    {"source": "manager_agent", "target": "tech_support_agent"},
+    {"source": "account_types_agent", "target": "output_node"},
+    {"source": "document_req_agent", "target": "output_node"},
+    {"source": "app_status_agent", "target": "output_node"},
+    {"source": "fee_structure_agent", "target": "output_node"},
+    {"source": "tech_support_agent", "target": "output_node"}
+  ]
+}
